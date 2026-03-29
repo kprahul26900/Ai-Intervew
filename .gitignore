@@ -1,0 +1,25 @@
+## .NET Build Artifacts
+bin/
+obj/
+
+## User-specific files
+*.rsuser
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+
+## Rider
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets / Config overrides
+appsettings.Development.json

@@ -1,0 +1,6 @@
+@AiInterview.API_HostAddress = http://localhost:5077
+
+GET {{AiInterview.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
